@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>university website</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+       <section class=" sub-header">
+        <nav>
+            <a href="index.html"><img src="image/logo.jpeg" alt="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <!--onclick="hideMenu()"></i>-->
+                 <i class="fa fa-window-close"  onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="Course.html">COURSE</a></li>
+                    <li><a href="Blog.html">BLOG</a></li>
+                    <li><a href="Contact.html">CONTACT</a></li>
+                </ul>
+              <!--onclick="showMenu()"></i>-->
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Contact Us</h1>
+      </section>
+
+
+<!---------contact content--------->
+
+<section class="location">
+   
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126863.12910880832!2d3.454584558091775!3d6.
+  461628454347024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf6de67f9b169%3A0xbbbfd2bb143b2221!2s106104%2C%20Lagos!
+  5e0!3m2!1sen!2sng!4v1775997934210!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" 
+  loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  
+
+</section>
+
+
+<section class="contact-us"> 
+
+<div class="row">
+    <div class="contact-col">
+        <div>
+            <i class="fa fa-home"></i>
+            <span>
+                <h5>ilaje road bariga</h5>
+                <p>123, Lagos, Nigeria</p>
+            </span>
+        </div>
+        <div>
+            <i class="fa fa-phone"></i>
+            <span>
+                <h5>+234 1234567890</h5>
+                <p>monday - friday  9:00 AM - 5:00 PM</p>
+            </span>
+        </div>
+        <div>
+            <i class="fa fa-envelope"></i>
+            <span>
+                <h5>info@university.edu.ng</h5>
+                <p>Send us your query at any time</p>
+            </span>
+        </div>
+    </div>
+
+<div class="contact-col">
+    <form action="form-handler .php" method="post">
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <input type="text" name="subject" placeholder="Enter your subject" required>
+        <textarea rows="8" name="message" placeholder="Message" required></textarea>
+        <button type="submit" class="hero-btn red-btn">Send Message</button>
+    </form>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+       <!--footer-->
+         <section class="footer">
+          <h4>About Us</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+          <div class="icons">
+                <i class="fa fa-facebook"></i>
+                <i class="fa fa-twitter"></i>
+                <i class="fa fa-instagram"></i>
+                <i class="fa fa-linkedin"></i>
+          </div>
+          <p>Made with <i class="fa fa-heart-o"></i> by CodeWithHarry</p>
+          </section>
+           <!--javascript-->
+      <script> 
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+      </script>
+        
+        
+   </body>
+</html>

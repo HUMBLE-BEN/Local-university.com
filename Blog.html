@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>university website</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+       <section class=" sub-header">
+        <nav>
+            <a href="index.html"><img src="image/logo.jpeg" alt="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <!--onclick="hideMenu()"></i>-->
+                 <i class="fa fa-window-close"  onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="Course.html">COURSE</a></li>
+                    <li><a href="Blog.html">BLOG</a></li>
+                    <li><a href="Contact.html">CONTACT</a></li>
+                </ul>
+              <!--onclick="showMenu()"></i>-->
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Certificate & Online Degree Programs  For 2026</h1>
+      </section>
+
+<section class="blog-content">
+    <div class="row">
+
+        <!-- Left Side -->
+        <div class="blog-left">
+            <img src="image/blog1.jpeg" alt="">
+            <h2>Our Certificate & Online Degree Programs For 2026</h2>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, asperiores eligendi!
+                Fuga unde eos dolorem quaerat quod minima veritatis veniam.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita ex laudantium 
+                tempore pariatur fugiat nulla animi inventore ipsum, quas voluptatem enim ullam tenetur,
+                 quo, dicta a id atque? Nostrum, expedita?<br><br><br>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.<br><br><br>
+            
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores quasi tenetur suscipit
+             possimus vero porro dolore fugiat reprehenderit natus. Quod perspiciatis placeat doloremque! 
+             Ipsam quasi natus soluta obcaecati ut molestiae!
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit illo dolore est recusandae.
+            </p>
+        
+        
+        <div class="comment-box">
+            <h3>Leave a Comment</h3>
+            
+            <form class="comment-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea rows="5" placeholder="Your Comment"></textarea>
+                <button type="submit" class="hero-btn red-btn">Post Comment</button>
+
+            </form>
+        </div>
+    
+
+
+
+
+
+
+
+
+
+        </div>
+        <!-- Right Side -->
+        <div class="blog-right">
+            <h3>Post Categories</h3>
+
+            <div>
+                <span>Business Analytics</span>
+                <span>21</span>
+            </div>
+
+            <div>
+                <span>Web Development</span>
+                <span>34</span>
+            </div>
+
+            <div>
+                <span>UX & UI Design</span>
+                <span>22</span>
+            </div>
+
+            <div>
+                <span>Data Science</span>
+                <span>43</span>
+            </div>
+
+            <div>
+                <span>Machine Learning</span>
+                <span>67</span>
+            </div>
+
+            <div>
+                <span>Artificial Intelligence</span>
+                <span>56</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+       <!--footer-->
+         <section class="footer">
+          <h4>About Us</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+          <div class="icons">
+                <i class="fa fa-facebook"></i>
+                <i class="fa fa-twitter"></i>
+                <i class="fa fa-instagram"></i>
+                <i class="fa fa-linkedin"></i>
+          </div>
+          <p>Made with <i class="fa fa-heart-o"></i> by CodeWithHarry</p>
+          </section>
+           <!--javascript-->
+      <script> 
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+      </script>
+        
+        
+   </body>
+</html>
